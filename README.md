@@ -10,7 +10,7 @@ I'm an AI Engineer at JPMorganChase in the UK. Day to day I work on an internal 
 
 ### How I got here
 
-I picked up a New Scientist book called Machines That Think back in 2021, and somewhere in that AI went from a vague interest to the thing I wanted to build a career around. Before that I'd done Computer Science, Maths and Business at A level. After school I worked at the NHS in finance for nearly two years, then joined JPMorganChase on their Technology Degree Apprenticeship. I've gone through Junior Product Owner, Data Engineer and now AI Engineer there. My studies: Data Science with Software Engineering, University of Exeter, 2023 to 2027.
+I picked up a New Scientist book called Machines That Think back in 2021, and somewhere in that AI went from a vague interest to the thing I wanted to build a career around. Before that I'd done Computer Science, Maths and Business at A level. After school I worked at the NHS in finance for nearly two years, then joined JPMorganChase, where I've been a Junior Product Owner, a Data Engineer and now an AI Engineer. My studies: Data Science with Software Engineering, University of Exeter, 2023 to 2027.
 
 ### What I'm into
 
