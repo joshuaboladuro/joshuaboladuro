@@ -1,12 +1,14 @@
 # Hi, I'm Joshua
 
+**[joshuaboladuro.com](https://joshuaboladuro.com)** has my CV, my blog and what I'm building.
+
 I'm an AI Engineer at JPMorganChase in the UK. Day to day I work on an internal agentic chatbot used across the firm, mostly on the applied side: LLM evaluation, conversation analytics, and the orchestration that lets the bot actually do things rather than just reply. I'm also a Global AI Ambassador internally, which mainly involves running sessions and demos so colleagues across the firm get real value out of our AI tools rather than just bouncing off them.
 
 ### Projects
 
 **[Voice Agent Lab](https://github.com/joshua-arun-ai/voice-agent-lab)** (Python). An open-source toolkit for building and testing AI voice agents on the phone, with UK numbers and British voices. One call script runs on three voice stacks, so you can compare quality and cost. Built with [Arun McGoay](https://github.com/Arun-FEDEV).
 
-**[Sentiment Prompt Analyser](https://github.com/joshuaboladuro/sentiment_prompt_analyser)** (Python and TypeScript). Shows how positive, neutral and negative a message reads, with exact percentages. The model training, API and command line tool are in Python, and the [live app](https://sentiment.joshuaboladuro.com) runs small open models in your browser.
+**[Sentiment Prompt Analyser](https://github.com/joshuaboladuro/sentiment_prompt_analyser)** (Python and TypeScript). Shows how positive, neutral and negative a message reads, with exact percentages, and lets you race open and closed language models on your own text. The model training, API and command line tool are in Python, and the [live app](https://sentiment.joshuaboladuro.com) runs small open models in your browser. Every accuracy figure comes from a test in the repo.
 
 ### How I got here
 
@@ -26,8 +28,8 @@ Certifications: Microsoft Azure AI Fundamentals, Databricks Fundamentals, AWS Cl
 
 ### Off the keyboard
 
-I run trails. I once did a 45k off the back of two weeks of training, which was a bad idea but a good lesson in just keeping moving. Currently building up for the Snowdonia Trail Half Marathon on my birthday.
+I run trails. I once did a 45k off the back of two weeks of training, which was a bad idea but a good lesson in just keeping moving. So far I've finished the Dorset Coast and Isle of Wight trail marathons and a 21k Spartan Beast.
 
 ### Get in touch
 
-Best places to reach me are [LinkedIn](https://www.linkedin.com/in/joshua-boladuro) and joshb971@outlook.com. Always up for a chat about agentic systems, enterprise AI, or running.
+Best places to reach me are [my website](https://joshuaboladuro.com), [LinkedIn](https://www.linkedin.com/in/joshua-boladuro) and joshb971@outlook.com. Always up for a chat about agentic systems, enterprise AI, or running.
