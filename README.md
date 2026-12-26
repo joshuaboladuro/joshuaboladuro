@@ -1,6 +1,6 @@
 # Hi, I'm Joshua
 
-**[joshuaboladuro.com](https://joshuaboladuro.com)** has my CV, my blog and what I'm building.
+**[joshuaboladuro.com](https://joshuaboladuro.com)** has my CV, blog and everything else about me. This page is for the code.
 
 I'm an AI Engineer at JPMorganChase in the UK. Day to day I work on an internal agentic chatbot used across the firm, mostly on the applied side: LLM evaluation, conversation analytics, and the orchestration that lets the bot actually do things rather than just reply. I'm also a Global AI Ambassador internally, which mainly involves running sessions and demos so colleagues across the firm get real value out of our AI tools rather than just bouncing off them.
 
@@ -10,9 +10,7 @@ I'm an AI Engineer at JPMorganChase in the UK. Day to day I work on an internal 
 
 **[Sentiment Prompt Analyser](https://github.com/joshuaboladuro/sentiment_prompt_analyser)** (Python and TypeScript). Shows how positive, neutral and negative a message reads, with exact percentages, and lets you race open and closed language models on your own text. The model training, API and command line tool are in Python, and the [live app](https://sentiment.joshuaboladuro.com) runs small open models in your browser. Every accuracy figure comes from a test in the repo.
 
-### How I got here
-
-I picked up a New Scientist book called Machines That Think back in 2021, and somewhere in that AI went from a vague interest to the thing I wanted to build a career around. Before that I'd done Computer Science, Maths and Business at A level. After school I worked at the NHS in finance for nearly two years, then joined JPMorganChase, where I've been a Junior Product Owner, a Data Engineer and now an AI Engineer. I studied Data Science with Software Engineering at the University of Exeter, 2023 to 2027.
+**[joshuaboladuro.com](https://github.com/joshuaboladuro/joshuaboladuro.com)** (HTML, CSS and Python). The code behind [my website](https://joshuaboladuro.com). Plain HTML with no framework, and a short Python script that builds the blog, CV lists, sitemap and feed.
 
 ### What I'm into
 
@@ -26,10 +24,6 @@ Python and SQL most of the time. PySpark and Databricks at work. AWS for infra. 
 
 Certifications: Microsoft Azure AI Fundamentals, Databricks Fundamentals, AWS Cloud.
 
-### Off the keyboard
-
-I run trails. I once did a 45k off the back of two weeks of training, which was a bad idea but a good lesson in just keeping moving. So far I've finished the Dorset Coast and Isle of Wight trail marathons and a 21k Spartan Beast.
-
 ### Get in touch
 
-Best places to reach me are [my website](https://joshuaboladuro.com), [LinkedIn](https://www.linkedin.com/in/joshua-boladuro) and joshb971@outlook.com. Always up for a chat about agentic systems, enterprise AI, or running.
+Best places to reach me are [my website](https://joshuaboladuro.com), [LinkedIn](https://www.linkedin.com/in/joshua-boladuro) and joshb971@outlook.com. Always up for a chat about agentic systems, enterprise AI or small models.
