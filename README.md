@@ -4,7 +4,7 @@ I'm an AI Engineer at JPMorganChase in the UK. Day to day I work on an internal 
 
 ### Projects
 
-**[AI Calls](https://github.com/joshua-arun-ai/ai-calls)** (Python). An open-source toolkit for testing how good AI is on the phone, with UK numbers and British voices. One call script runs on three voice stacks, so you can compare quality and cost. Built with [Arun McGoay](https://github.com/Arun-FEDEV).
+**[Voice Agent Lab](https://github.com/joshua-arun-ai/voice-agent-lab)** (Python). An open-source toolkit for building and testing AI voice agents on the phone, with UK numbers and British voices. One call script runs on three voice stacks, so you can compare quality and cost. Built with [Arun McGoay](https://github.com/Arun-FEDEV).
 
 **[Sentiment Prompt Analyser](https://github.com/joshuaboladuro/sentiment_prompt_analyser)** (Python and TypeScript). Shows how positive, neutral and negative a message reads, with exact percentages. The model training, API and command line tool are in Python, and the [live app](https://sentiment.joshuaboladuro.com) runs small open models in your browser.
 
