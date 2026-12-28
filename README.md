@@ -1,4 +1,4 @@
-<a href="https://joshuaboladuro.com"><img src="images/intro-card-joshua.png" width="100%" alt="Hi, I'm Joshua, an AI Engineer at JPMorganChase. I fine-tune, evaluate and deploy AI models: open-weight models, evals and agents."></a>
+<a href="https://joshuaboladuro.com"><img src="images/intro-card-left.png" width="100%" alt="Hi, I'm Joshua, an AI Engineer at JPMorganChase. I fine-tune, evaluate and deploy AI models: open-weight models, evals and agents."></a>
 
 <p>
   <a href="https://joshuaboladuro.com"><img src="images/button-site.png" height="40" alt="joshuaboladuro.com"></a>
