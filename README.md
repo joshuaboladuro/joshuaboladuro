@@ -1,4 +1,4 @@
-<a href="https://joshuaboladuro.com"><img src="images/intro-card-boat.png" width="100%" alt="Hi, I'm Joshua, an AI Engineer at JPMorganChase. I build with language models: open-weight models, evals and agents."></a>
+<a href="https://joshuaboladuro.com"><img src="images/intro-card-engineer.png" width="100%" alt="Hi, I'm Joshua, an AI Engineer at JPMorganChase. I fine-tune, evaluate and deploy AI models: open-weight models, evals and agents."></a>
 
 <p>
   <a href="https://joshuaboladuro.com"><img src="images/button-site.png" height="40" alt="joshuaboladuro.com"></a>
@@ -6,7 +6,7 @@
   <a href="https://joshuaboladuro.com/#contact"><img src="images/button-email.png" height="40" alt="Email me"></a>
 </p>
 
-I work on an internal agentic chatbot used across the firm, mostly on LLM evaluation, conversation analytics and the orchestration that lets the bot do things rather than just reply. I'm also a Global AI Ambassador, running sessions and demos so colleagues get real value out of our AI tools.
+I work on an internal agentic chatbot that over 300,000 JPMorganChase employees can use, mostly on LLM evaluation, conversation analytics and the orchestration that lets the bot do things rather than just reply. I'm also a Global AI Ambassador, running sessions and demos so colleagues get real value out of our AI tools.
 
 ## Projects
 
