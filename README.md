@@ -1,29 +1,42 @@
-# Hi, I'm Joshua
+<a href="https://joshuaboladuro.com"><img src="images/banner.png" width="100%" alt="Hi, I'm Joshua, an AI Engineer at JPMorganChase. I build with language models."></a>
 
-**[joshuaboladuro.com](https://joshuaboladuro.com)** has my CV, blog and everything else about me. This page is for the code.
+<p>
+  <a href="https://joshuaboladuro.com"><img src="images/button-site.png" height="40" alt="joshuaboladuro.com"></a>
+  <a href="https://www.linkedin.com/in/joshua-boladuro"><img src="images/button-linkedin.png" height="40" alt="LinkedIn"></a>
+  <a href="mailto:joshb971@outlook.com"><img src="images/button-email.png" height="40" alt="Email me"></a>
+</p>
 
-I'm an AI Engineer at JPMorganChase in the UK. Day to day I work on an internal agentic chatbot used across the firm, mostly on the applied side: LLM evaluation, conversation analytics, and the orchestration that lets the bot actually do things rather than just reply. I'm also a Global AI Ambassador internally, which mainly involves running sessions and demos so colleagues across the firm get real value out of our AI tools rather than just bouncing off them.
+I work on an internal agentic chatbot used across the firm, mostly on LLM evaluation, conversation analytics and the orchestration that lets the bot do things rather than just reply. I'm also a Global AI Ambassador, running sessions and demos so colleagues get real value out of our AI tools.
 
-### Projects
+## Projects
 
-**[Voice Agent Lab](https://github.com/joshua-arun-ai/voice-agent-lab)** (Python). An open-source toolkit for building and testing AI voice agents on the phone, with UK numbers and British voices. One call script runs on three voice stacks, so you can compare quality and cost. Built with [Arun McGoay](https://github.com/Arun-FEDEV).
+<a href="https://github.com/joshuaboladuro/sentiment_prompt_analyser"><img src="images/semantic.png" width="100%" alt="Semantic Prompt Analyser. An example message scored as 82.4% positive, 11.8% neutral and 5.8% negative."></a>
 
-**[Sentiment Prompt Analyser](https://github.com/joshuaboladuro/sentiment_prompt_analyser)** (Python and TypeScript). Shows how positive, neutral and negative a message reads, with exact percentages, and lets you race open and closed language models on your own text. The model training, API and command line tool are in Python, and the [live app](https://sentiment.joshuaboladuro.com) runs small open models in your browser. Every accuracy figure comes from a test in the repo.
+Shows how positive, neutral and negative a message reads, with exact percentages, and lets you race open and closed language models on your own text. Every accuracy figure comes from a test in the repo.
 
-**[joshuaboladuro.com](https://github.com/joshuaboladuro/joshuaboladuro.com)** (HTML, CSS and Python). The code behind [my website](https://joshuaboladuro.com). Plain HTML with no framework, and a short Python script that builds the blog, CV lists, sitemap and feed.
+<p>
+  <a href="https://sentiment.joshuaboladuro.com"><img src="images/button-app.png" height="40" alt="Try the live app"></a>
+  <a href="https://github.com/joshuaboladuro/sentiment_prompt_analyser"><img src="images/button-code.png" height="40" alt="See the code for Semantic Prompt Analyser"></a>
+</p>
 
-### What I'm into
+<a href="https://github.com/joshua-arun-ai/voice-agent-lab"><img src="images/voice.png" width="100%" alt="Voice Agent Lab. An AI assistant opening a phone call, and the three voice stacks it runs on: Pipecat, LiveKit and Vapi."></a>
 
-Classification problems, evaluations, and actually understanding what's going on inside the models rather than just calling APIs. One of the things I built at work is a multi class classifier that figures out which department and team a user belongs to from how they use our internal chatbot. I can't put the code up here because it's firm property, but happy to talk through the approach.
+An open-source toolkit for building and testing AI voice agents. One call script runs on three voice stacks, so you can compare quality and cost. Built with [Arun McGoay](https://github.com/Arun-FEDEV).
 
-I'm currently working through Hands On Machine Learning by Aurélien Géron and chipping away at Elements of Statistical Learning. The longer term plan is to specialise in small and open-weight models, and use them in place of large ones wherever a smaller model does the job.
+<p>
+  <a href="https://github.com/joshua-arun-ai/voice-agent-lab"><img src="images/button-code.png" height="40" alt="See the code for Voice Agent Lab"></a>
+</p>
 
-### Stack
+The code behind [my website](https://joshuaboladuro.com) is [here too](https://github.com/joshuaboladuro/joshuaboladuro.com).
 
-Python and SQL most of the time. PySpark and Databricks at work. AWS for infra. scikit learn, PyTorch and Hugging Face when I'm building. I rely heavily on Claude (with custom skills, sub agents and md rules) and Cowork for my day to day workflow, and I cross check across a couple of models when something matters.
+## What I'm into
 
-Certifications: Microsoft Azure AI Fundamentals, Databricks Fundamentals, AWS Cloud.
+Classification problems, evaluations, and understanding what's going on inside the models rather than just calling APIs. At work I built a multi class classifier that figures out which department and team someone belongs to from how they use our chatbot. The code belongs to the firm, but I'm happy to talk through the approach.
 
-### Get in touch
+I'm working through Hands On Machine Learning by Aurélien Géron and Elements of Statistical Learning. The longer term plan is to specialise in small and open-weight models, and use them in place of large ones wherever a smaller model does the job.
 
-Best places to reach me are [my website](https://joshuaboladuro.com), [LinkedIn](https://www.linkedin.com/in/joshua-boladuro) and joshb971@outlook.com. Always up for a chat about agentic systems, enterprise AI or small models.
+<img src="images/stack.png" width="100%" alt="What I work with. Every day: Python and SQL. At work: PySpark, Databricks and AWS. When I'm building: PyTorch, scikit-learn and open-weight models.">
+
+I use Claude every day, with my own skills, sub agents and rules, and cross check across a couple of models when something matters.
+
+**Certifications:** Microsoft Azure AI Fundamentals, Databricks Fundamentals, AWS Cloud Practitioner.
