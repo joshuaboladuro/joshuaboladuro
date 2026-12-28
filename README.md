@@ -1,4 +1,4 @@
-<a href="https://joshuaboladuro.com"><img src="images/banner.png" width="100%" alt="Hi, I'm Joshua, an AI Engineer at JPMorganChase. I build with language models."></a>
+<a href="https://joshuaboladuro.com"><img src="images/banner-card.png" width="100%" alt="Hi, I'm Joshua, an AI Engineer at JPMorganChase. I build with language models."></a>
 
 <p>
   <a href="https://joshuaboladuro.com"><img src="images/button-site.png" height="40" alt="joshuaboladuro.com"></a>
@@ -10,7 +10,7 @@ I work on an internal agentic chatbot used across the firm, mostly on LLM evalua
 
 ## Projects
 
-<a href="https://github.com/joshuaboladuro/sentiment_prompt_analyser"><img src="images/semantic.png" width="100%" alt="Semantic Prompt Analyser. An example message scored as 82.4% positive, 11.8% neutral and 5.8% negative."></a>
+<a href="https://github.com/joshuaboladuro/sentiment_prompt_analyser"><img src="images/semantic-card.png" width="100%" alt="Semantic Prompt Analyser. An example message scored as 82.4% positive, 11.8% neutral and 5.8% negative."></a>
 
 Shows how positive, neutral and negative a message reads, with exact percentages, and lets you race open and closed language models on your own text. Every accuracy figure comes from a test in the repo.
 
@@ -19,7 +19,7 @@ Shows how positive, neutral and negative a message reads, with exact percentages
   <a href="https://github.com/joshuaboladuro/sentiment_prompt_analyser"><img src="images/button-code.png" height="40" alt="See the code for Semantic Prompt Analyser"></a>
 </p>
 
-<a href="https://github.com/joshua-arun-ai/voice-agent-lab"><img src="images/voice.png" width="100%" alt="Voice Agent Lab. An AI assistant opening a phone call, and the three voice stacks it runs on: Pipecat, LiveKit and Vapi."></a>
+<a href="https://github.com/joshua-arun-ai/voice-agent-lab"><img src="images/voice-card.png" width="100%" alt="Voice Agent Lab. An AI assistant opening a phone call, and the three voice stacks it runs on: Pipecat, LiveKit and Vapi."></a>
 
 An open-source toolkit for building and testing AI voice agents. One call script runs on three voice stacks, so you can compare quality and cost. Built with [Arun McGoay](https://github.com/Arun-FEDEV).
 
@@ -35,7 +35,7 @@ Classification problems, evaluations, and understanding what's going on inside t
 
 I'm working through Hands On Machine Learning by Aurélien Géron and Elements of Statistical Learning. The longer term plan is to specialise in small and open-weight models, and use them in place of large ones wherever a smaller model does the job.
 
-<img src="images/stack.png" width="100%" alt="What I work with. Every day: Python and SQL. At work: PySpark, Databricks and AWS. When I'm building: PyTorch, scikit-learn and open-weight models.">
+<img src="images/stack-card.png" width="100%" alt="What I work with. Every day: Python and SQL. At work: PySpark, Databricks and AWS. When I'm building: PyTorch, scikit-learn and open-weight models.">
 
 I use Claude every day, with my own skills, sub agents and rules, and cross check across a couple of models when something matters.
 
