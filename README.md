@@ -1,4 +1,4 @@
-<a href="https://joshuaboladuro.com"><img src="images/intro-card-city.png" width="100%" alt="Hi, I'm Joshua, an AI Engineer at JPMorganChase. I fine-tune, evaluate and deploy AI models: open-weight models, evals and agents."></a>
+<p><a href="https://joshuaboladuro.com"><img src="images/banner-top.png" width="100%" align="top" alt="Hi, I'm Joshua, an AI Engineer at JPMorganChase. I fine-tune, evaluate and deploy AI models."></a><a href="https://joshuaboladuro.com"><img src="images/banner-joshua.png" width="44%" align="top" alt="Go to joshuaboladuro.com"></a><a href="https://joshuaboladuro.com/blog/open-weight-language-models/"><img src="images/banner-models.png" width="26%" align="top" alt="Open-weight models: read the 2026 list"></a><a href="https://joshuaboladuro.com/blog/small-models-for-simple-tasks/"><img src="images/banner-evals.png" width="12%" align="top" alt="Evals: read how I test models"></a><a href="https://joshuaboladuro.com/blog/ai-agents-small-models/"><img src="images/banner-agents.png" width="18%" align="top" alt="Agents: read my approach to AI agents"></a></p>
 
 <p>
   <a href="https://joshuaboladuro.com"><img src="images/button-site.png" height="40" alt="joshuaboladuro.com"></a>
@@ -10,24 +10,28 @@ I work on an internal agentic chatbot that over 300,000 JPMorganChase employees 
 
 ## Projects
 
-<a href="https://github.com/joshuaboladuro/sentiment_prompt_analyser"><img src="images/semantic-card.png" width="100%" alt="Semantic Prompt Analyser. An example message scored as 82.4% positive, 11.8% neutral and 5.8% negative."></a>
-
-Shows how positive, neutral and negative a message reads, with exact percentages. I fine-tuned a small model on 45,615 labelled tweets, quantised it to 23 MB and run it in your browser with ONNX and WebAssembly, so scoring needs no API call. Add your own documents and it answers from them using RAG with Postgres and pgvector, and a chat agent chooses between 11 tools to score, search and rewrite. You can also race open and closed language models on the same question.
-
-The proof is in the repo: the [training code](https://github.com/joshuaboladuro/sentiment_prompt_analyser/tree/main/training) and [every evaluation](https://github.com/joshuaboladuro/sentiment_prompt_analyser/blob/main/docs/evaluations.md).
+<a href="https://sentiment.joshuaboladuro.com"><img src="images/semantic-card.png" width="100%" alt="Semantic Prompt Analyser. An example message scored as 82.4% positive, 11.8% neutral and 5.8% negative."></a>
 
 <p>
   <a href="https://sentiment.joshuaboladuro.com"><img src="images/button-app.png" height="40" alt="Try the live app"></a>
   <a href="https://github.com/joshuaboladuro/sentiment_prompt_analyser"><img src="images/button-code.png" height="40" alt="See the code for Semantic Prompt Analyser"></a>
 </p>
 
+Shows how positive, neutral and negative a message reads, with exact percentages. I fine-tuned a small model on 45,615 labelled tweets, quantised it to 23 MB and run it in your browser with ONNX and WebAssembly, so scoring needs no API call. Add your own documents and it answers from them using RAG with Postgres and pgvector, and a chat agent chooses between 11 tools to score, search and rewrite. You can also race open and closed language models on the same question.
+
+The proof is in the repo: the [training code](https://github.com/joshuaboladuro/sentiment_prompt_analyser/tree/main/training) and [every evaluation](https://github.com/joshuaboladuro/sentiment_prompt_analyser/blob/main/docs/evaluations.md).
+
+<br>
+
 <a href="https://github.com/joshua-arun-ai/voice-agent-lab"><img src="images/voice-call-card.png" width="100%" alt="Voice Agent Lab. A live phone call between an AI voice agent and a person, shown as sound waves. Runs on Pipecat, LiveKit and Vapi."></a>
+
+<p>
+  <a href="https://github.com/joshua-arun-ai/voice-agent-lab"><img src="images/button-voice-code.png" height="40" alt="See the code for Voice Agent Lab"></a>
+</p>
 
 An open-source toolkit for building and testing AI voice agents. One call script runs on three voice stacks, so you can compare quality and cost.
 
-<p>
-  <a href="https://github.com/joshua-arun-ai/voice-agent-lab"><img src="images/button-code.png" height="40" alt="See the code for Voice Agent Lab"></a>
-</p>
+<br>
 
 The code behind [my website](https://joshuaboladuro.com) is [here too](https://github.com/joshuaboladuro/joshuaboladuro.com).
 
