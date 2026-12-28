@@ -1,4 +1,4 @@
-<a href="https://joshuaboladuro.com"><img src="images/banner-card.png" width="100%" alt="Hi, I'm Joshua, an AI Engineer at JPMorganChase. I build with language models: open-weight models, evals and agents."></a>
+<a href="https://joshuaboladuro.com"><img src="images/intro-card.png" width="100%" alt="Hi, I'm Joshua, an AI Engineer at JPMorganChase. I build with language models: open-weight models, evals and agents."></a>
 
 <p>
   <a href="https://joshuaboladuro.com"><img src="images/button-site.png" height="40" alt="joshuaboladuro.com"></a>
@@ -19,7 +19,7 @@ Shows how positive, neutral and negative a message reads, with exact percentages
   <a href="https://github.com/joshuaboladuro/sentiment_prompt_analyser"><img src="images/button-code.png" height="40" alt="See the code for Semantic Prompt Analyser"></a>
 </p>
 
-<a href="https://github.com/joshua-arun-ai/voice-agent-lab"><img src="images/voice-card.png" width="100%" alt="Voice Agent Lab. A live phone call between an AI voice agent and a person, shown as sound waves. Runs on Pipecat, LiveKit and Vapi."></a>
+<a href="https://github.com/joshua-arun-ai/voice-agent-lab"><img src="images/voice-call-card.png" width="100%" alt="Voice Agent Lab. A live phone call between an AI voice agent and a person, shown as sound waves. Runs on Pipecat, LiveKit and Vapi."></a>
 
 An open-source toolkit for building and testing AI voice agents. One call script runs on three voice stacks, so you can compare quality and cost.
 
