@@ -12,7 +12,9 @@ I work on an internal agentic chatbot used across the firm, mostly on LLM evalua
 
 <a href="https://github.com/joshuaboladuro/sentiment_prompt_analyser"><img src="images/semantic-card.png" width="100%" alt="Semantic Prompt Analyser. An example message scored as 82.4% positive, 11.8% neutral and 5.8% negative."></a>
 
-Shows how positive, neutral and negative a message reads, with exact percentages. I fine-tuned a small model on 45,615 labelled tweets, quantised it to 23 MB and run it in your browser with ONNX and WebAssembly, so scoring needs no API call. You can also race open and closed language models on your own text, and every accuracy figure comes from a test in the repo.
+Shows how positive, neutral and negative a message reads, with exact percentages. I fine-tuned a small model on 45,615 labelled tweets, quantised it to 23 MB and run it in your browser with ONNX and WebAssembly, so scoring needs no API call. Add your own documents and it answers from them using RAG with Postgres and pgvector, and a chat agent chooses between 11 tools to score, search and rewrite. You can also race open and closed language models on the same question.
+
+The proof is in the repo: the [training code](https://github.com/joshuaboladuro/sentiment_prompt_analyser/tree/main/training) and [every evaluation](https://github.com/joshuaboladuro/sentiment_prompt_analyser/blob/main/docs/evaluations.md).
 
 <p>
   <a href="https://sentiment.joshuaboladuro.com"><img src="images/button-app.png" height="40" alt="Try the live app"></a>
