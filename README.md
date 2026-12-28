@@ -1,9 +1,9 @@
-<a href="https://joshuaboladuro.com"><img src="images/banner-card.png" width="100%" alt="Hi, I'm Joshua, an AI Engineer at JPMorganChase. I build with language models."></a>
+<a href="https://joshuaboladuro.com"><img src="images/banner-card.png" width="100%" alt="Hi, I'm Joshua, an AI Engineer at JPMorganChase. I build with language models: open-weight models, evals and agents."></a>
 
 <p>
   <a href="https://joshuaboladuro.com"><img src="images/button-site.png" height="40" alt="joshuaboladuro.com"></a>
   <a href="https://www.linkedin.com/in/joshua-boladuro"><img src="images/button-linkedin.png" height="40" alt="LinkedIn"></a>
-  <a href="mailto:joshb971@outlook.com"><img src="images/button-email.png" height="40" alt="Email me"></a>
+  <a href="https://joshuaboladuro.com/#contact"><img src="images/button-email.png" height="40" alt="Email me"></a>
 </p>
 
 I work on an internal agentic chatbot used across the firm, mostly on LLM evaluation, conversation analytics and the orchestration that lets the bot do things rather than just reply. I'm also a Global AI Ambassador, running sessions and demos so colleagues get real value out of our AI tools.
@@ -19,9 +19,9 @@ Shows how positive, neutral and negative a message reads, with exact percentages
   <a href="https://github.com/joshuaboladuro/sentiment_prompt_analyser"><img src="images/button-code.png" height="40" alt="See the code for Semantic Prompt Analyser"></a>
 </p>
 
-<a href="https://github.com/joshua-arun-ai/voice-agent-lab"><img src="images/voice-card.png" width="100%" alt="Voice Agent Lab. An AI assistant opening a phone call, and the three voice stacks it runs on: Pipecat, LiveKit and Vapi."></a>
+<a href="https://github.com/joshua-arun-ai/voice-agent-lab"><img src="images/voice-card.png" width="100%" alt="Voice Agent Lab. A live phone call between an AI voice agent and a person, shown as sound waves. Runs on Pipecat, LiveKit and Vapi."></a>
 
-An open-source toolkit for building and testing AI voice agents. One call script runs on three voice stacks, so you can compare quality and cost. Built with [Arun McGoay](https://github.com/Arun-FEDEV).
+An open-source toolkit for building and testing AI voice agents. One call script runs on three voice stacks, so you can compare quality and cost.
 
 <p>
   <a href="https://github.com/joshua-arun-ai/voice-agent-lab"><img src="images/button-code.png" height="40" alt="See the code for Voice Agent Lab"></a>
